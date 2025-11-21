@@ -1,0 +1,257 @@
+[0.021s] Invoking command in '/home/jycheon/limo_project/build/quad_surface_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake /home/jycheon/limo_project/src/traversability-nav2/quad_surface_msg -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/quad_surface_msg
+[0.093s] -- The C compiler identification is GNU 11.4.0
+[0.167s] -- The CXX compiler identification is GNU 11.4.0
+[0.176s] -- Detecting C compiler ABI info
+[0.259s] -- Detecting C compiler ABI info - done
+[0.268s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.268s] -- Detecting C compile features
+[0.268s] -- Detecting C compile features - done
+[0.271s] -- Detecting CXX compiler ABI info
+[0.366s] -- Detecting CXX compiler ABI info - done
+[0.377s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.377s] -- Detecting CXX compile features
+[0.378s] -- Detecting CXX compile features - done
+[0.383s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.589s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.704s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.710s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.719s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.770s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.811s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.230s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.557s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.091s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.133s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.138s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.189s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.190s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.190s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.191s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.235s] -- Found PythonExtra: .so  
+[2.409s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.452s] -- Added test 'lint_cmake' to check CMake code style
+[2.452s] -- Added test 'xmllint' to check XML markup files
+[2.456s] -- Configuring done
+[2.503s] -- Generating done
+[2.517s] -- Build files have been written to: /home/jycheon/limo_project/build/quad_surface_msg
+[2.545s] Invoked command in '/home/jycheon/limo_project/build/quad_surface_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake /home/jycheon/limo_project/src/traversability-nav2/quad_surface_msg -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/quad_surface_msg
+[2.552s] Invoking command in '/home/jycheon/limo_project/build/quad_surface_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --build /home/jycheon/limo_project/build/quad_surface_msg -- -j22 -l22
+[2.637s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.656s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.727s] [  5%] Built target ament_cmake_python_copy_quad_surface_msg
+[3.476s] [  5%] Built target quad_surface_msg__cpp
+[3.514s] [  7%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.517s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.544s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.695s] [ 15%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_generator_c.dir/rosidl_generator_c/quad_surface_msg/msg/detail/quad__functions.c.o[0m
+[3.730s] [ 17%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_generator_c.dir/rosidl_generator_c/quad_surface_msg/msg/detail/quad_surface__functions.c.o[0m
+[3.926s] [ 20%] [32m[1mLinking C shared library libquad_surface_msg__rosidl_generator_c.so[0m
+[4.033s] [ 20%] Built target quad_surface_msg__rosidl_generator_c
+[4.082s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.104s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.104s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.136s] running egg_info
+[4.137s] creating quad_surface_msg.egg-info
+[4.138s] writing quad_surface_msg.egg-info/PKG-INFO
+[4.138s] writing dependency_links to quad_surface_msg.egg-info/dependency_links.txt
+[4.138s] writing top-level names to quad_surface_msg.egg-info/top_level.txt
+[4.148s] writing manifest file 'quad_surface_msg.egg-info/SOURCES.txt'
+[4.148s] reading manifest file 'quad_surface_msg.egg-info/SOURCES.txt'
+[4.148s] writing manifest file 'quad_surface_msg.egg-info/SOURCES.txt'
+[4.220s] [ 28%] Built target ament_cmake_python_build_quad_surface_msg_egg
+[4.231s] [ 30%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quad_surface_msg/msg/detail/quad_surface__type_support.cpp.o[0m
+[4.238s] [ 33%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quad_surface_msg/msg/detail/quad__type_support.cpp.o[0m
+[4.246s] [ 35%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quad_surface_msg/msg/quad__type_support.cpp.o[0m
+[4.258s] [ 38%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quad_surface_msg/msg/quad_surface__type_support.cpp.o[0m
+[4.597s] [ 41%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quad_surface_msg/msg/detail/dds_fastrtps/quad_surface__type_support.cpp.o[0m
+[4.597s] [ 43%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quad_surface_msg/msg/detail/dds_fastrtps/quad__type_support.cpp.o[0m
+[4.644s] [ 46%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/quad_surface_msg/msg/quad__type_support.cpp.o[0m
+[4.650s] [ 48%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/quad_surface_msg/msg/quad_surface__type_support.cpp.o[0m
+[4.690s] [ 51%] [32m[1mLinking CXX shared library libquad_surface_msg__rosidl_typesupport_cpp.so[0m
+[4.735s] [ 53%] [32m[1mLinking CXX shared library libquad_surface_msg__rosidl_typesupport_c.so[0m
+[4.747s] [ 56%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quad_surface_msg/msg/detail/quad__type_support.c.o[0m
+[4.752s] [ 58%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quad_surface_msg/msg/detail/quad_surface__type_support.c.o[0m
+[4.769s] [ 58%] Built target quad_surface_msg__rosidl_typesupport_cpp
+[4.823s] [ 61%] [32m[1mLinking C shared library libquad_surface_msg__rosidl_typesupport_introspection_c.so[0m
+[4.831s] [ 61%] Built target quad_surface_msg__rosidl_typesupport_c
+[4.882s] [ 61%] Built target quad_surface_msg__rosidl_typesupport_introspection_c
+[4.899s] [ 64%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quad_surface_msg/msg/detail/quad__type_support_c.cpp.o[0m
+[4.899s] [ 66%] [32mBuilding CXX object CMakeFiles/quad_surface_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quad_surface_msg/msg/detail/quad_surface__type_support_c.cpp.o[0m
+[5.000s] [ 69%] [32m[1mLinking CXX shared library libquad_surface_msg__rosidl_typesupport_introspection_cpp.so[0m
+[5.150s] [ 71%] [32m[1mLinking CXX shared library libquad_surface_msg__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.156s] [ 71%] Built target quad_surface_msg__rosidl_typesupport_introspection_cpp
+[5.241s] [ 71%] Built target quad_surface_msg__rosidl_typesupport_fastrtps_cpp
+[5.358s] [ 74%] [32m[1mLinking CXX shared library libquad_surface_msg__rosidl_typesupport_fastrtps_c.so[0m
+[5.452s] [ 74%] Built target quad_surface_msg__rosidl_typesupport_fastrtps_c
+[5.477s] [ 74%] Built target quad_surface_msg
+[5.504s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.995s] [ 76%] Built target quad_surface_msg__py
+[6.021s] [ 79%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_generator_py.dir/rosidl_generator_py/quad_surface_msg/msg/_quad_s.c.o[0m
+[6.027s] [ 82%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_generator_py.dir/rosidl_generator_py/quad_surface_msg/msg/_quad_surface_s.c.o[0m
+[6.180s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/quad_surface_msg/libquad_surface_msg__rosidl_generator_py.so[0m
+[6.230s] [ 84%] Built target quad_surface_msg__rosidl_generator_py
+[6.259s] [ 89%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/quad_surface_msg/_quad_surface_msg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.259s] [ 89%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/quad_surface_msg/_quad_surface_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.261s] [ 92%] [32mBuilding C object CMakeFiles/quad_surface_msg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/quad_surface_msg/_quad_surface_msg_s.ep.rosidl_typesupport_c.c.o[0m
+[6.375s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.416s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.439s] [100%] [32m[1mLinking C shared library rosidl_generator_py/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.439s] [100%] Built target quad_surface_msg__rosidl_typesupport_c__pyext
+[6.490s] [100%] Built target quad_surface_msg__rosidl_typesupport_fastrtps_c__pyext
+[6.490s] [100%] Built target quad_surface_msg__rosidl_typesupport_introspection_c__pyext
+[6.753s] Invoked command in '/home/jycheon/limo_project/build/quad_surface_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --build /home/jycheon/limo_project/build/quad_surface_msg -- -j22 -l22
+[6.759s] Invoking command in '/home/jycheon/limo_project/build/quad_surface_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --install /home/jycheon/limo_project/build/quad_surface_msg
+[6.768s] -- Install configuration: ""
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/ament_index/resource_index/rosidl_interfaces/quad_surface_msg
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/rosidl_generator_c__visibility_control.h
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/quad_surface.h
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/quad.h
+[6.768s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail
+[6.769s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__functions.c
+[6.769s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__struct.h
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__type_support.h
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__struct.h
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__functions.h
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__type_support.h
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__functions.c
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__functions.h
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/library_path.sh
+[6.770s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/library_path.dsv
+[6.771s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_generator_c.so
+[6.771s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_generator_c.so" to ""
+[6.771s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg
+[6.772s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg
+[6.772s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.772s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail
+[6.772s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__rosidl_typesupport_fastrtps_c.h
+[6.772s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__rosidl_typesupport_fastrtps_c.h
+[6.772s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_fastrtps_c.so
+[6.772s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_fastrtps_c.so" to ""
+[6.772s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg
+[6.772s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg
+[6.772s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail
+[6.772s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__type_support.c
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__type_support.c
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__rosidl_typesupport_introspection_c.h
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__rosidl_typesupport_introspection_c.h
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_introspection_c.so
+[6.773s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_introspection_c.so" to ""
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_c.so
+[6.773s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_c.so" to ""
+[6.773s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg
+[6.773s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg
+[6.773s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/quad.hpp
+[6.774s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.774s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/quad_surface.hpp
+[6.774s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail
+[6.774s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__struct.hpp
+[6.774s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__builder.hpp
+[6.774s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__traits.hpp
+[6.775s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__type_support.hpp
+[6.775s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__traits.hpp
+[6.775s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__type_support.hpp
+[6.775s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__builder.hpp
+[6.775s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__struct.hpp
+[6.776s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg
+[6.776s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg
+[6.776s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.776s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail
+[6.776s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/dds_fastrtps
+[6.777s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__rosidl_typesupport_fastrtps_cpp.hpp
+[6.777s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__rosidl_typesupport_fastrtps_cpp.hpp
+[6.777s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_fastrtps_cpp.so
+[6.778s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.778s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg
+[6.778s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg
+[6.778s] -- Up-to-date: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail
+[6.778s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__rosidl_typesupport_introspection_cpp.hpp
+[6.778s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__type_support.cpp
+[6.778s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad_surface__type_support.cpp
+[6.779s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/include/quad_surface_msg/quad_surface_msg/msg/detail/quad__rosidl_typesupport_introspection_cpp.hpp
+[6.779s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_introspection_cpp.so
+[6.779s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_introspection_cpp.so" to ""
+[6.779s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_cpp.so
+[6.780s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_typesupport_cpp.so" to ""
+[6.780s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/pythonpath.sh
+[6.780s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/pythonpath.dsv
+[6.780s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg-0.0.0-py3.10.egg-info
+[6.780s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg-0.0.0-py3.10.egg-info/PKG-INFO
+[6.780s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg-0.0.0-py3.10.egg-info/top_level.txt
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/_quad_surface_msg_s.ep.rosidl_typesupport_introspection_c.c
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/_quad_surface_msg_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.781s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/_quad_surface.py
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/_quad.py
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/_quad_surface_s.c
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/_quad_s.c
+[6.782s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/__init__.py
+[6.783s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/_quad_surface_msg_s.ep.rosidl_typesupport_c.c
+[6.783s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/__init__.py
+[6.783s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/libquad_surface_msg__rosidl_generator_py.so
+[6.866s] Listing '/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg'...
+[6.866s] Compiling '/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/__init__.py'...
+[6.866s] Listing '/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg'...
+[6.866s] Compiling '/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/__init__.py'...
+[6.866s] Compiling '/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/_quad.py'...
+[6.866s] Compiling '/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/msg/_quad_surface.py'...
+[6.879s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.879s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.879s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.879s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.880s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.880s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/local/lib/python3.10/dist-packages/quad_surface_msg/quad_surface_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.880s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_generator_py.so
+[6.880s] -- Set runtime path of "/home/jycheon/limo_project/install/quad_surface_msg/lib/libquad_surface_msg__rosidl_generator_py.so" to ""
+[6.880s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/msg/Quad.idl
+[6.880s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/msg/QuadSurface.idl
+[6.880s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/msg/Quad.msg
+[6.880s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/msg/QuadSurface.msg
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/ament_index/resource_index/package_run_dependencies/quad_surface_msg
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/ament_index/resource_index/parent_prefix_path/quad_surface_msg
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/ament_prefix_path.sh
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/ament_prefix_path.dsv
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/path.sh
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/environment/path.dsv
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/local_setup.bash
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/local_setup.sh
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/local_setup.zsh
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/local_setup.dsv
+[6.881s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/package.dsv
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/ament_index/resource_index/packages/quad_surface_msg
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_generator_cExport.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_generator_cExport-noconfig.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_typesupport_fastrtps_cExport.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_introspection_cExport.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_cExport.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_cExport-noconfig.cmake
+[6.882s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_generator_cppExport.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_introspection_cppExport.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_cppExport.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msg__rosidl_typesupport_cppExport-noconfig.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_generator_pyExport.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/export_quad_surface_msg__rosidl_generator_pyExport-noconfig.cmake
+[6.883s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/rosidl_cmake-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/ament_cmake_export_libraries-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/ament_cmake_export_targets-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msgConfig.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/cmake/quad_surface_msgConfig-version.cmake
+[6.884s] -- Installing: /home/jycheon/limo_project/install/quad_surface_msg/share/quad_surface_msg/package.xml
+[6.887s] Invoked command in '/home/jycheon/limo_project/build/quad_surface_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --install /home/jycheon/limo_project/build/quad_surface_msg

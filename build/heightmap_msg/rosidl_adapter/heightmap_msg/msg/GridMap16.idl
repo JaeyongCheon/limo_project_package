@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from heightmap_msg/msg/GridMap16.msg
+// generated code does not contain a copyright notice
+
+#include "nav_msgs/msg/MapMetaData.idl"
+#include "std_msgs/msg/Header.idl"
+
+module heightmap_msg {
+  module msg {
+    @verbatim (language="comment", text=
+      "This message is a custom version of the standard OccupancyGrid" "\n"
+      "but with int16 data for higher precision height values.")
+    struct GridMap16 {
+      std_msgs::msg::Header header;
+
+      nav_msgs::msg::MapMetaData info;
+
+      sequence<int16> data;
+    };
+  };
+};

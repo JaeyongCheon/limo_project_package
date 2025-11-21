@@ -1,0 +1,222 @@
+[0.028s] Invoking command in '/home/jycheon/limo_project/build/grid_map_pcl': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_ros/lib:/home/jycheon/limo_project/install/grid_map_cv/lib:/home/jycheon/limo_project/install/grid_map_msgs/lib:/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jycheon/limo_project/install/grid_map_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jycheon/limo_project/src/grid_map/grid_map_pcl -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/grid_map_pcl
+[0.100s] -- The C compiler identification is GNU 11.4.0
+[0.176s] -- The CXX compiler identification is GNU 11.4.0
+[0.186s] -- Detecting C compiler ABI info
+[0.272s] -- Detecting C compiler ABI info - done
+[0.282s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.282s] -- Detecting C compile features
+[0.283s] -- Detecting C compile features - done
+[0.287s] -- Detecting CXX compiler ABI info
+[0.395s] -- Detecting CXX compiler ABI info - done
+[0.406s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.406s] -- Detecting CXX compile features
+[0.407s] -- Detecting CXX compile features - done
+[0.413s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.648s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.786s] -- Found grid_map_cmake_helpers: 2.0.1 (/home/jycheon/limo_project/install/grid_map_cmake_helpers/share/grid_map_cmake_helpers/cmake)
+[0.786s] -- Found grid_map_core: 2.0.1 (/home/jycheon/limo_project/install/grid_map_core/share/grid_map_core/cmake)
+[0.795s] -- Found grid_map_msgs: 2.0.1 (/home/jycheon/limo_project/install/grid_map_msgs/share/grid_map_msgs/cmake)
+[0.846s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.854s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.867s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.880s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.900s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.958s] -- Found grid_map_ros: 2.0.1 (/home/jycheon/limo_project/install/grid_map_ros/share/grid_map_ros/cmake)
+[1.101s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.105s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.138s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.211s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.215s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.238s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.242s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.255s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.271s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.284s] -- Looking for pthread.h
+[1.377s] -- Looking for pthread.h - found
+[1.377s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.467s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.469s] -- Found Threads: TRUE  
+[1.662s] -- Checking for module 'eigen3'
+[1.680s] --   Found eigen3, version 3.4.0
+[1.723s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.723s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.760s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[1.787s] -- Checking for module 'flann'
+[1.807s] --   Found flann, version 1.9.1
+[1.871s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.872s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.929s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.940s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[2.119s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[2.119s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[2.128s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[2.159s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[2.206s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[2.226s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[2.468s] -- Found X11: /usr/include   
+[2.468s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[2.575s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[2.576s] -- Looking for gethostbyname
+[2.658s] -- Looking for gethostbyname - found
+[2.658s] -- Looking for connect
+[2.737s] -- Looking for connect - found
+[2.737s] -- Looking for remove
+[2.825s] -- Looking for remove - found
+[2.825s] -- Looking for shmat
+[2.928s] -- Looking for shmat - found
+[2.928s] -- Looking for IceConnectionNumber in ICE
+[3.028s] -- Looking for IceConnectionNumber in ICE - found
+[3.183s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[3.186s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[3.191s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[3.194s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[3.224s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[3.247s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[3.256s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[3.268s] -- Found utf8cpp: /usr/include/utf8cpp  
+[3.670s] -- Checking for module 'libusb-1.0'
+[3.761s] --   Found libusb-1.0, version 1.0.25
+[3.905s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[3.916s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[3.917s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[4.354s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[4.355s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[4.356s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.145s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[5.171s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.199s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.826s] -- Found Qhull version 8.0.2
+[6.401s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.785s] -- looking for PCL_COMMON
+[6.787s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[6.787s] -- looking for PCL_KDTREE
+[6.790s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[6.793s] -- looking for PCL_OCTREE
+[6.793s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[6.793s] -- looking for PCL_SEARCH
+[6.808s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[6.808s] -- looking for PCL_SAMPLE_CONSENSUS
+[6.815s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[6.815s] -- looking for PCL_FILTERS
+[6.818s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[6.818s] -- looking for PCL_2D
+[6.820s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[6.822s] -- looking for PCL_GEOMETRY
+[6.823s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[6.823s] -- looking for PCL_IO
+[6.828s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[6.829s] -- looking for PCL_FEATURES
+[6.832s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[6.832s] -- looking for PCL_ML
+[6.837s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[6.837s] -- looking for PCL_SEGMENTATION
+[6.843s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[6.844s] -- looking for PCL_VISUALIZATION
+[6.847s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[6.850s] -- looking for PCL_SURFACE
+[6.851s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[6.852s] -- looking for PCL_REGISTRATION
+[6.858s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[6.858s] -- looking for PCL_KEYPOINTS
+[6.863s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[6.867s] -- looking for PCL_TRACKING
+[6.868s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[6.872s] -- looking for PCL_RECOGNITION
+[6.875s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[6.880s] -- looking for PCL_STEREO
+[6.882s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[6.882s] -- looking for PCL_APPS
+[6.888s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[6.892s] -- looking for PCL_IN_HAND_SCANNER
+[6.896s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[6.897s] -- looking for PCL_MODELER
+[6.897s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[6.897s] -- looking for PCL_POINT_CLOUD_EDITOR
+[6.902s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[6.902s] -- looking for PCL_OUTOFCORE
+[6.905s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[6.905s] -- looking for PCL_PEOPLE
+[6.911s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[6.915s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[8.149s] -- Setting build type to Release as none was specified.
+[8.333s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[8.922s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[8.966s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[8.967s] -- Configured cppcheck include dirs: /home/jycheon/limo_project/src/grid_map/grid_map_pcl/include
+[8.967s] -- Configured cppcheck exclude dirs and/or files: 
+[8.975s] -- Added test 'flake8' to check Python code syntax and style conventions
+[8.975s] -- Added test 'lint_cmake' to check CMake code style
+[8.976s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[8.978s] -- Added test 'uncrustify' to check C / C++ code style
+[8.978s] -- Configured uncrustify additional arguments: 
+[8.984s] -- Added test 'xmllint' to check XML markup files
+[8.996s] -- Configuring done
+[9.559s] -- Generating done
+[9.672s] -- Build files have been written to: /home/jycheon/limo_project/build/grid_map_pcl
+[9.846s] Invoked command in '/home/jycheon/limo_project/build/grid_map_pcl' returned '0': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_ros/lib:/home/jycheon/limo_project/install/grid_map_cv/lib:/home/jycheon/limo_project/install/grid_map_msgs/lib:/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jycheon/limo_project/install/grid_map_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/jycheon/limo_project/src/grid_map/grid_map_pcl -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/grid_map_pcl
+[9.856s] Invoking command in '/home/jycheon/limo_project/build/grid_map_pcl': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_ros/lib:/home/jycheon/limo_project/install/grid_map_cv/lib:/home/jycheon/limo_project/install/grid_map_msgs/lib:/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jycheon/limo_project/install/grid_map_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jycheon/limo_project/build/grid_map_pcl -- -j22 -l22
+[10.074s] [  5%] [32mBuilding CXX object CMakeFiles/grid_map_pcl.dir/src/helpers.cpp.o[0m
+[10.077s] [ 15%] [32mBuilding CXX object CMakeFiles/grid_map_pcl.dir/src/GridMapPclLoader.cpp.o[0m
+[10.081s] [ 15%] [32mBuilding CXX object CMakeFiles/grid_map_pcl.dir/src/PointcloudProcessor.cpp.o[0m
+[10.081s] [ 21%] [32mBuilding CXX object CMakeFiles/grid_map_pcl.dir/src/PclLoaderParameters.cpp.o[0m
+[10.088s] [ 26%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[10.091s] [ 31%] [32mBuilding CXX object CMakeFiles/grid_map_pcl.dir/src/GridMapPclConverter.cpp.o[0m
+[10.123s] [ 36%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[12.876s] [ 42%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[13.041s] [ 42%] Built target gtest_main
+[26.119s] [ 47%] [32m[1mLinking CXX static library libgtest.a[0m
+[26.252s] [ 47%] Built target gtest
+[29.990s] [ 52%] [32m[1mLinking CXX shared library libgrid_map_pcl.so[0m
+[32.044s] [ 52%] Built target grid_map_pcl
+[32.083s] [ 57%] [32mBuilding CXX object CMakeFiles/grid_map_pcl-test.dir/test/HelpersTest.cpp.o[0m
+[32.083s] [ 63%] [32mBuilding CXX object CMakeFiles/grid_map_pcl-test.dir/test/GridMapPclLoaderTest.cpp.o[0m
+[32.092s] [ 68%] [32mBuilding CXX object CMakeFiles/grid_map_pcl_loader_node.dir/src/grid_map_pcl_loader_node.cpp.o[0m
+[32.092s] [ 73%] [32mBuilding CXX object CMakeFiles/grid_map_pcl-test.dir/test/test_grid_map_pcl.cpp.o[0m
+[32.096s] [ 78%] [32mBuilding CXX object CMakeFiles/grid_map_pcl-test.dir/test/test_helpers.cpp.o[0m
+[32.105s] [ 84%] [32mBuilding CXX object CMakeFiles/grid_map_pcl-test.dir/test/PointcloudCreator.cpp.o[0m
+[32.117s] [ 89%] [32mBuilding CXX object CMakeFiles/grid_map_pcl-test.dir/test/PointcloudProcessorTest.cpp.o[0m
+[48.115s] [ 94%] [32m[1mLinking CXX executable grid_map_pcl-test[0m
+[50.354s] [ 94%] Built target grid_map_pcl-test
+[51.141s] [100%] [32m[1mLinking CXX executable grid_map_pcl_loader_node[0m
+[52.373s] [100%] Built target grid_map_pcl_loader_node
+[52.388s] Invoked command in '/home/jycheon/limo_project/build/grid_map_pcl' returned '0': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_ros/lib:/home/jycheon/limo_project/install/grid_map_cv/lib:/home/jycheon/limo_project/install/grid_map_msgs/lib:/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jycheon/limo_project/install/grid_map_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/jycheon/limo_project/build/grid_map_pcl -- -j22 -l22
+[52.392s] Invoking command in '/home/jycheon/limo_project/build/grid_map_pcl': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_ros/lib:/home/jycheon/limo_project/install/grid_map_cv/lib:/home/jycheon/limo_project/install/grid_map_msgs/lib:/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jycheon/limo_project/install/grid_map_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jycheon/limo_project/build/grid_map_pcl
+[52.408s] -- Install configuration: "Release"
+[52.408s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/lib/libgrid_map_pcl.so
+[52.409s] -- Set runtime path of "/home/jycheon/limo_project/install/grid_map_pcl/lib/libgrid_map_pcl.so" to ""
+[52.409s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/lib/grid_map_pcl/grid_map_pcl_loader_node
+[52.410s] -- Set runtime path of "/home/jycheon/limo_project/install/grid_map_pcl/lib/grid_map_pcl/grid_map_pcl_loader_node" to ""
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl/PclLoaderParameters.hpp
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl/grid_map_pcl.hpp
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl/helpers.hpp
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl/GridMapPclConverter.hpp
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl/PointcloudProcessor.hpp
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/include/grid_map_pcl/GridMapPclLoader.hpp
+[52.410s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/config
+[52.411s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/config/parameters.yaml
+[52.411s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/launch
+[52.411s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/launch/grid_map_pcl_loader_launch.py
+[52.411s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/test_data/
+[52.411s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/test_data//plane_noisy.pcd
+[52.412s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/test_data//parameters.yaml
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/environment/library_path.sh
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/environment/library_path.dsv
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/ament_index/resource_index/package_run_dependencies/grid_map_pcl
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/ament_index/resource_index/parent_prefix_path/grid_map_pcl
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/environment/ament_prefix_path.sh
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/environment/ament_prefix_path.dsv
+[52.413s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/environment/path.sh
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/environment/path.dsv
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/local_setup.bash
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/local_setup.sh
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/local_setup.zsh
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/local_setup.dsv
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/package.dsv
+[52.414s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/ament_index/resource_index/packages/grid_map_pcl
+[52.415s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/cmake/ament_cmake_export_include_directories-extras.cmake
+[52.415s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/cmake/ament_cmake_export_libraries-extras.cmake
+[52.415s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/cmake/grid_map_pclConfig.cmake
+[52.415s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/cmake/grid_map_pclConfig-version.cmake
+[52.415s] -- Installing: /home/jycheon/limo_project/install/grid_map_pcl/share/grid_map_pcl/package.xml
+[52.420s] Invoked command in '/home/jycheon/limo_project/build/grid_map_pcl' returned '0': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_ros:/home/jycheon/limo_project/install/grid_map_cv:/home/jycheon/limo_project/install/grid_map_msgs:/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_ros/lib:/home/jycheon/limo_project/install/grid_map_cv/lib:/home/jycheon/limo_project/install/grid_map_msgs/lib:/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/jycheon/limo_project/install/grid_map_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/jycheon/limo_project/build/grid_map_pcl

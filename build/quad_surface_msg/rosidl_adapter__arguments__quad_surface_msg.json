@@ -1,0 +1,7 @@
+{
+  "package_name": "quad_surface_msg",
+  "non_idl_tuples": [
+    "/home/jycheon/limo_project/src/traversability-nav2/quad_surface_msg:msg/Quad.msg",
+    "/home/jycheon/limo_project/src/traversability-nav2/quad_surface_msg:msg/QuadSurface.msg"
+  ]
+}

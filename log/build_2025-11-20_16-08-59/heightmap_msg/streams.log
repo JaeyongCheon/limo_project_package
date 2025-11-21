@@ -1,0 +1,229 @@
+[0.027s] Invoking command in '/home/jycheon/limo_project/build/heightmap_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake /home/jycheon/limo_project/src/traversability-nav2/heightmap_msg -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/heightmap_msg
+[0.104s] -- The C compiler identification is GNU 11.4.0
+[0.176s] -- The CXX compiler identification is GNU 11.4.0
+[0.185s] -- Detecting C compiler ABI info
+[0.274s] -- Detecting C compiler ABI info - done
+[0.284s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.284s] -- Detecting C compile features
+[0.285s] -- Detecting C compile features - done
+[0.289s] -- Detecting CXX compiler ABI info
+[0.378s] -- Detecting CXX compiler ABI info - done
+[0.389s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.390s] -- Detecting CXX compile features
+[0.390s] -- Detecting CXX compile features - done
+[0.393s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.583s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.694s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.700s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.709s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.760s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.800s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[0.831s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.215s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.526s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.073s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.117s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.122s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.173s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.174s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.174s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.174s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.213s] -- Found PythonExtra: .so  
+[2.346s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.392s] -- Added test 'lint_cmake' to check CMake code style
+[2.394s] -- Added test 'xmllint' to check XML markup files
+[2.402s] -- Configuring done
+[2.450s] -- Generating done
+[2.472s] -- Build files have been written to: /home/jycheon/limo_project/build/heightmap_msg
+[2.501s] Invoked command in '/home/jycheon/limo_project/build/heightmap_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake /home/jycheon/limo_project/src/traversability-nav2/heightmap_msg -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/heightmap_msg
+[2.503s] Invoking command in '/home/jycheon/limo_project/build/heightmap_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --build /home/jycheon/limo_project/build/heightmap_msg -- -j22 -l22
+[2.573s] [  3%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.593s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.661s] [  6%] Built target ament_cmake_python_copy_heightmap_msg
+[3.096s] [  6%] Built target heightmap_msg__cpp
+[3.125s] [  9%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[3.135s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.175s] [ 16%] [32mBuilding C object CMakeFiles/heightmap_msg__rosidl_generator_c.dir/rosidl_generator_c/heightmap_msg/msg/detail/grid_map16__functions.c.o[0m
+[3.181s] [ 19%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[3.333s] running egg_info
+[3.333s] creating heightmap_msg.egg-info
+[3.333s] writing heightmap_msg.egg-info/PKG-INFO
+[3.333s] writing dependency_links to heightmap_msg.egg-info/dependency_links.txt
+[3.337s] writing top-level names to heightmap_msg.egg-info/top_level.txt
+[3.338s] writing manifest file 'heightmap_msg.egg-info/SOURCES.txt'
+[3.355s] reading manifest file 'heightmap_msg.egg-info/SOURCES.txt'
+[3.356s] writing manifest file 'heightmap_msg.egg-info/SOURCES.txt'
+[3.438s] [ 19%] Built target ament_cmake_python_build_heightmap_msg_egg
+[3.471s] [ 22%] [32m[1mLinking C shared library libheightmap_msg__rosidl_generator_c.so[0m
+[3.658s] [ 22%] Built target heightmap_msg__rosidl_generator_c
+[3.688s] [ 25%] [32mBuilding CXX object CMakeFiles/heightmap_msg__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/heightmap_msg/msg/grid_map16__type_support.cpp.o[0m
+[3.693s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[3.705s] [ 32%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[3.707s] [ 35%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.870s] [ 38%] [32mBuilding CXX object CMakeFiles/heightmap_msg__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/heightmap_msg/msg/detail/dds_fastrtps/grid_map16__type_support.cpp.o[0m
+[4.185s] [ 41%] [32m[1mLinking CXX shared library libheightmap_msg__rosidl_typesupport_cpp.so[0m
+[4.262s] [ 41%] Built target heightmap_msg__rosidl_typesupport_cpp
+[4.323s] [ 45%] [32mBuilding C object CMakeFiles/heightmap_msg__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/heightmap_msg/msg/detail/grid_map16__type_support.c.o[0m
+[4.499s] [ 48%] [32m[1mLinking C shared library libheightmap_msg__rosidl_typesupport_introspection_c.so[0m
+[4.517s] [ 51%] [32mBuilding CXX object CMakeFiles/heightmap_msg__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/heightmap_msg/msg/detail/grid_map16__type_support.cpp.o[0m
+[4.537s] [ 54%] [32mBuilding CXX object CMakeFiles/heightmap_msg__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/heightmap_msg/msg/detail/grid_map16__type_support_c.cpp.o[0m
+[4.562s] [ 58%] [32mBuilding CXX object CMakeFiles/heightmap_msg__rosidl_typesupport_c.dir/rosidl_typesupport_c/heightmap_msg/msg/grid_map16__type_support.cpp.o[0m
+[4.600s] [ 58%] Built target heightmap_msg__rosidl_typesupport_introspection_c
+[4.717s] [ 61%] [32m[1mLinking CXX shared library libheightmap_msg__rosidl_typesupport_c.so[0m
+[4.772s] [ 64%] [32m[1mLinking CXX shared library libheightmap_msg__rosidl_typesupport_fastrtps_cpp.so[0m
+[4.819s] [ 64%] Built target heightmap_msg__rosidl_typesupport_c
+[4.999s] [ 64%] Built target heightmap_msg__rosidl_typesupport_fastrtps_cpp
+[5.078s] [ 67%] [32m[1mLinking CXX shared library libheightmap_msg__rosidl_typesupport_introspection_cpp.so[0m
+[5.160s] [ 70%] [32m[1mLinking CXX shared library libheightmap_msg__rosidl_typesupport_fastrtps_c.so[0m
+[5.252s] [ 70%] Built target heightmap_msg__rosidl_typesupport_fastrtps_c
+[5.258s] [ 70%] Built target heightmap_msg__rosidl_typesupport_introspection_cpp
+[5.281s] [ 70%] Built target heightmap_msg
+[5.306s] [ 74%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.662s] [ 74%] Built target heightmap_msg__py
+[5.684s] [ 77%] [32mBuilding C object CMakeFiles/heightmap_msg__rosidl_generator_py.dir/rosidl_generator_py/heightmap_msg/msg/_grid_map16_s.c.o[0m
+[5.794s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/heightmap_msg/libheightmap_msg__rosidl_generator_py.so[0m
+[5.842s] [ 80%] Built target heightmap_msg__rosidl_generator_py
+[5.871s] [ 83%] [32mBuilding C object CMakeFiles/heightmap_msg__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/heightmap_msg/_heightmap_msg_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[5.874s] [ 87%] [32mBuilding C object CMakeFiles/heightmap_msg__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/heightmap_msg/_heightmap_msg_s.ep.rosidl_typesupport_c.c.o[0m
+[5.875s] [ 90%] [32mBuilding C object CMakeFiles/heightmap_msg__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/heightmap_msg/_heightmap_msg_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.978s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/heightmap_msg/heightmap_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.026s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/heightmap_msg/heightmap_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.073s] [100%] [32m[1mLinking C shared library rosidl_generator_py/heightmap_msg/heightmap_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.075s] [100%] Built target heightmap_msg__rosidl_typesupport_introspection_c__pyext
+[6.081s] [100%] Built target heightmap_msg__rosidl_typesupport_fastrtps_c__pyext
+[6.143s] [100%] Built target heightmap_msg__rosidl_typesupport_c__pyext
+[6.164s] Invoked command in '/home/jycheon/limo_project/build/heightmap_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --build /home/jycheon/limo_project/build/heightmap_msg -- -j22 -l22
+[6.167s] Invoking command in '/home/jycheon/limo_project/build/heightmap_msg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --install /home/jycheon/limo_project/build/heightmap_msg
+[6.185s] -- Install configuration: ""
+[6.185s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/ament_index/resource_index/rosidl_interfaces/heightmap_msg
+[6.185s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg
+[6.186s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg
+[6.186s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/rosidl_generator_c__visibility_control.h
+[6.186s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail
+[6.186s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__type_support.h
+[6.186s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__functions.h
+[6.187s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__functions.c
+[6.187s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__struct.h
+[6.187s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/grid_map16.h
+[6.188s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/library_path.sh
+[6.188s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/library_path.dsv
+[6.189s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_generator_c.so
+[6.189s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_generator_c.so" to ""
+[6.190s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg
+[6.190s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg
+[6.190s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.190s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail
+[6.190s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__rosidl_typesupport_fastrtps_c.h
+[6.191s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_fastrtps_c.so
+[6.192s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_fastrtps_c.so" to ""
+[6.192s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg
+[6.192s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg
+[6.192s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail
+[6.192s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__rosidl_typesupport_introspection_c.h
+[6.193s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__type_support.c
+[6.193s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.193s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_introspection_c.so
+[6.194s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_introspection_c.so" to ""
+[6.194s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_c.so
+[6.195s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_c.so" to ""
+[6.196s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg
+[6.196s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg
+[6.196s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.196s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail
+[6.197s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__traits.hpp
+[6.197s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__struct.hpp
+[6.197s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__builder.hpp
+[6.197s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__type_support.hpp
+[6.197s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/grid_map16.hpp
+[6.197s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg
+[6.197s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg
+[6.198s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.198s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail
+[6.198s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/dds_fastrtps
+[6.198s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__rosidl_typesupport_fastrtps_cpp.hpp
+[6.198s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_fastrtps_cpp.so
+[6.199s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.199s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg
+[6.199s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg
+[6.199s] -- Up-to-date: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail
+[6.199s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__rosidl_typesupport_introspection_cpp.hpp
+[6.199s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/include/heightmap_msg/heightmap_msg/msg/detail/grid_map16__type_support.cpp
+[6.199s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_introspection_cpp.so
+[6.200s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_introspection_cpp.so" to ""
+[6.200s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_cpp.so
+[6.201s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_typesupport_cpp.so" to ""
+[6.201s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/pythonpath.sh
+[6.201s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/pythonpath.dsv
+[6.201s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg-0.0.0-py3.10.egg-info
+[6.202s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg-0.0.0-py3.10.egg-info/PKG-INFO
+[6.202s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg-0.0.0-py3.10.egg-info/dependency_links.txt
+[6.202s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg-0.0.0-py3.10.egg-info/SOURCES.txt
+[6.202s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg-0.0.0-py3.10.egg-info/top_level.txt
+[6.203s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg
+[6.203s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.203s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.203s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/_heightmap_msg_s.ep.rosidl_typesupport_c.c
+[6.203s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/_heightmap_msg_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.204s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg
+[6.204s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg/_grid_map16.py
+[6.204s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg/_grid_map16_s.c
+[6.204s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg/__init__.py
+[6.204s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.205s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/libheightmap_msg__rosidl_generator_py.so
+[6.205s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/_heightmap_msg_s.ep.rosidl_typesupport_introspection_c.c
+[6.205s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/__init__.py
+[6.324s] Listing '/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg'...
+[6.325s] Compiling '/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/__init__.py'...
+[6.325s] Listing '/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg'...
+[6.325s] Compiling '/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg/__init__.py'...
+[6.325s] Compiling '/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/msg/_grid_map16.py'...
+[6.350s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.350s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.350s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.350s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.350s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.351s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/local/lib/python3.10/dist-packages/heightmap_msg/heightmap_msg_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[6.351s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_generator_py.so
+[6.351s] -- Set runtime path of "/home/jycheon/limo_project/install/heightmap_msg/lib/libheightmap_msg__rosidl_generator_py.so" to ""
+[6.351s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/msg/GridMap16.idl
+[6.351s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/msg/GridMap16.msg
+[6.352s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/ament_index/resource_index/package_run_dependencies/heightmap_msg
+[6.352s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/ament_index/resource_index/parent_prefix_path/heightmap_msg
+[6.352s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/ament_prefix_path.sh
+[6.352s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/ament_prefix_path.dsv
+[6.352s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/path.sh
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/environment/path.dsv
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/local_setup.bash
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/local_setup.sh
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/local_setup.zsh
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/local_setup.dsv
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/package.dsv
+[6.353s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/ament_index/resource_index/packages/heightmap_msg
+[6.354s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_generator_cExport.cmake
+[6.354s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_generator_cExport-noconfig.cmake
+[6.354s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_typesupport_fastrtps_cExport.cmake
+[6.354s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.354s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_introspection_cExport.cmake
+[6.355s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.355s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_cExport.cmake
+[6.355s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_cExport-noconfig.cmake
+[6.355s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_generator_cppExport.cmake
+[6.356s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.356s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.357s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_introspection_cppExport.cmake
+[6.357s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.358s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_cppExport.cmake
+[6.358s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msg__rosidl_typesupport_cppExport-noconfig.cmake
+[6.358s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_generator_pyExport.cmake
+[6.358s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/export_heightmap_msg__rosidl_generator_pyExport-noconfig.cmake
+[6.358s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/rosidl_cmake-extras.cmake
+[6.359s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.359s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.360s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/ament_cmake_export_libraries-extras.cmake
+[6.360s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/ament_cmake_export_targets-extras.cmake
+[6.360s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.360s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.360s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msgConfig.cmake
+[6.361s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/cmake/heightmap_msgConfig-version.cmake
+[6.361s] -- Installing: /home/jycheon/limo_project/install/heightmap_msg/share/heightmap_msg/package.xml
+[6.367s] Invoked command in '/home/jycheon/limo_project/build/heightmap_msg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --install /home/jycheon/limo_project/build/heightmap_msg

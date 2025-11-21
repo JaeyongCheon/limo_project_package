@@ -1,0 +1,51 @@
+running egg_info
+creating ../../../build/traversability/traversability.egg-info
+writing ../../../build/traversability/traversability.egg-info/PKG-INFO
+writing dependency_links to ../../../build/traversability/traversability.egg-info/dependency_links.txt
+writing entry points to ../../../build/traversability/traversability.egg-info/entry_points.txt
+writing requirements to ../../../build/traversability/traversability.egg-info/requires.txt
+writing top-level names to ../../../build/traversability/traversability.egg-info/top_level.txt
+writing manifest file '../../../build/traversability/traversability.egg-info/SOURCES.txt'
+reading manifest file '../../../build/traversability/traversability.egg-info/SOURCES.txt'
+writing manifest file '../../../build/traversability/traversability.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/jycheon/limo_project/build/traversability/build
+creating /home/jycheon/limo_project/build/traversability/build/lib
+creating /home/jycheon/limo_project/build/traversability/build/lib/traversability
+copying traversability/grid_transform.py -> /home/jycheon/limo_project/build/traversability/build/lib/traversability
+copying traversability/fused_traversability_map.py -> /home/jycheon/limo_project/build/traversability/build/lib/traversability
+copying traversability/pcl_to_heightmap.py -> /home/jycheon/limo_project/build/traversability/build/lib/traversability
+copying traversability/terrain_surface.py -> /home/jycheon/limo_project/build/traversability/build/lib/traversability
+copying traversability/__init__.py -> /home/jycheon/limo_project/build/traversability/build/lib/traversability
+running install
+running install_lib
+creating /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability
+copying /home/jycheon/limo_project/build/traversability/build/lib/traversability/grid_transform.py -> /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability
+copying /home/jycheon/limo_project/build/traversability/build/lib/traversability/fused_traversability_map.py -> /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability
+copying /home/jycheon/limo_project/build/traversability/build/lib/traversability/pcl_to_heightmap.py -> /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability
+copying /home/jycheon/limo_project/build/traversability/build/lib/traversability/terrain_surface.py -> /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability
+copying /home/jycheon/limo_project/build/traversability/build/lib/traversability/__init__.py -> /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability
+byte-compiling /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability/grid_transform.py to grid_transform.cpython-310.pyc
+byte-compiling /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability/fused_traversability_map.py to fused_traversability_map.cpython-310.pyc
+byte-compiling /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability/pcl_to_heightmap.py to pcl_to_heightmap.cpython-310.pyc
+byte-compiling /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability/terrain_surface.py to terrain_surface.cpython-310.pyc
+byte-compiling /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/jycheon/limo_project/install/traversability/share/ament_index
+creating /home/jycheon/limo_project/install/traversability/share/ament_index/resource_index
+creating /home/jycheon/limo_project/install/traversability/share/ament_index/resource_index/packages
+copying resource/traversability -> /home/jycheon/limo_project/install/traversability/share/ament_index/resource_index/packages
+copying package.xml -> /home/jycheon/limo_project/install/traversability/share/traversability
+creating /home/jycheon/limo_project/install/traversability/share/traversability/launch
+copying launch/traversability.launch.py -> /home/jycheon/limo_project/install/traversability/share/traversability/launch
+creating /home/jycheon/limo_project/install/traversability/share/traversability/config
+copying config/traversability_params.yaml -> /home/jycheon/limo_project/install/traversability/share/traversability/config
+running install_egg_info
+Copying ../../../build/traversability/traversability.egg-info to /home/jycheon/limo_project/install/traversability/lib/python3.10/site-packages/traversability-0.0.0-py3.10.egg-info
+running install_scripts
+Installing fused_traversability_map script to /home/jycheon/limo_project/install/traversability/lib/traversability
+Installing grid_transform script to /home/jycheon/limo_project/install/traversability/lib/traversability
+Installing pcl_to_heightmap script to /home/jycheon/limo_project/install/traversability/lib/traversability
+Installing terrain_surface script to /home/jycheon/limo_project/install/traversability/lib/traversability
+writing list of installed files to '/home/jycheon/limo_project/build/traversability/install.log'

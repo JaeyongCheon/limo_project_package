@@ -1,0 +1,6 @@
+{
+  "package_name": "heightmap_msg",
+  "non_idl_tuples": [
+    "/home/jycheon/limo_project/src/traversability-nav2/heightmap_msg:msg/GridMap16.msg"
+  ]
+}

@@ -1,0 +1,4 @@
+source;share/quad_surface_msg/environment/ament_prefix_path.sh
+source;share/quad_surface_msg/environment/library_path.sh
+source;share/quad_surface_msg/environment/path.sh
+source;share/quad_surface_msg/environment/pythonpath.sh

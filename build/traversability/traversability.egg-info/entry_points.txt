@@ -1,0 +1,6 @@
+[console_scripts]
+fused_traversability_map = traversability.fused_traversability_map:main
+grid_transform = traversability.grid_transform:main
+pcl_to_heightmap = traversability.pcl_to_heightmap:main
+terrain_surface = traversability.terrain_surface:main
+

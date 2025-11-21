@@ -1,0 +1,2 @@
+source;share/nav2_traversability_plugin/environment/ament_prefix_path.sh
+source;share/nav2_traversability_plugin/environment/path.sh

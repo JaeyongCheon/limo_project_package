@@ -1,0 +1,204 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+
+Visualization Manager:
+  Displays:
+    - Class: rviz_common/Group
+      Name: "Robot"
+      Enabled: true
+      Displays:
+        - Class: rviz_default_plugins/RobotModel
+          Name: RobotModel
+          Enabled: true
+          Description Topic:
+            Value: /robot_description
+          Visual Enabled: true
+          Collision Enabled: false
+          
+        - Class: rviz_default_plugins/TF
+          Name: TF
+          Enabled: true
+          Frame Timeout: 15.0
+          Frames:
+            All Enabled: false
+            base_footprint:
+              Value: true
+            base_link:
+              Value: true
+            odom:
+              Value: true
+            map:
+              Value: true
+          Show Axes: true
+          Show Names: true
+
+    - Class: rviz_common/Group
+      Name: "SLAM & Maps"
+      Enabled: true
+      Displays:
+        - Class: rviz_default_plugins/Map
+          Name: "SLAM Map"
+          Enabled: true
+          Topic:
+            Value: /map
+          Color Scheme: map
+          Alpha: 0.7
+          Draw Behind: true
+          
+        - Class: nav2_rviz_plugins/ParticleCloud
+          Name: "Particle Cloud"
+          Enabled: false
+          Topic:
+            Value: /particle_cloud
+
+    - Class: rviz_common/Group
+      Name: "Costmaps (위험도 맵)"
+      Enabled: false
+      Displays:
+        - Class: rviz_default_plugins/Map
+          Name: "Global Costmap"
+          Enabled: true
+          Topic:
+            Value: /global_costmap/costmap
+          Color Scheme: costmap
+          Alpha: 0.8
+          Draw Behind: false
+          
+        - Class: rviz_default_plugins/Map
+          Name: "Local Costmap"
+          Enabled: true
+          Topic:
+            Value: /local_costmap/costmap
+          Color Scheme: costmap
+          Alpha: 0.8
+          Draw Behind: false
+
+    - Class: rviz_common/Group
+      Name: "Traversability (지형 분석)"
+      Enabled: false
+      Displays:
+        - Class: grid_map_rviz_plugin/GridMapDisplay
+          Name: "Traversability Map"
+          Enabled: true
+          Topic:
+            Value: /traversability_odom
+          Show Grid Lines: false
+          Alpha: 1.0
+          Height Layer: elevation
+          Color Layer: traversability
+          Use Rainbow: false
+          Invert Rainbow: false
+          Min Color:
+            R: 255
+            G: 0
+            B: 0
+          Max Color:
+            R: 0
+            G: 255
+            B: 0
+          
+        - Class: grid_map_rviz_plugin/GridMapDisplay
+          Name: "Height Map"
+          Enabled: false
+          Topic:
+            Value: /heightmap_odom
+          Show Grid Lines: false
+          Alpha: 0.8
+          Height Layer: elevation
+          Color Layer: elevation
+          
+        - Class: grid_map_rviz_plugin/GridMapDisplay
+          Name: "Fused Heightmap"
+          Enabled: false
+          Topic:
+            Value: /heightmap_fused_odom
+          Show Grid Lines: false
+          Alpha: 0.8
+
+    - Class: rviz_common/Group
+      Name: "Sensors"
+      Enabled: true
+      Displays:
+        - Class: rviz_default_plugins/LaserScan
+          Name: "Laser Scan"
+          Enabled: true
+          Topic:
+            Value: /scan
+          Size: 0.05
+          Color: 255; 0; 0
+          Alpha: 0.8
+          
+        - Class: rviz_default_plugins/Camera
+          Name: "RGB Camera"
+          Enabled: false
+          Topic:
+            Value: /camera/rgb/image_raw
+            
+        - Class: rviz_default_plugins/PointCloud2
+          Name: "Point Cloud"
+          Enabled: false
+          Topic:
+            Value: /rtabmap/cloud_map
+          Size: 0.03
+          Color Transformer: RGB8
+          Alpha: 0.5
+
+    - Class: rviz_common/Group
+      Name: "Navigation"
+      Enabled: true
+      Displays:
+        - Class: rviz_default_plugins/Path
+          Name: "Global Plan"
+          Enabled: true
+          Topic:
+            Value: /plan
+          Color: 255; 255; 0
+          Line Style: Lines
+          Line Width: 0.03
+          
+        - Class: rviz_default_plugins/Path
+          Name: "Local Plan"
+          Enabled: true
+          Topic:
+            Value: /local_plan
+          Color: 0; 255; 0
+          Line Style: Lines
+          Line Width: 0.03
+          
+        - Class: nav2_rviz_plugins/GoalPose
+          Name: "Goal Pose"
+          Enabled: true
+          Topic:
+            Value: /goal_pose
+
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: odom
+    Frame Rate: 30
+
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+    - Class: rviz_default_plugins/SetInitialPose
+      Topic:
+        Value: /initialpose
+    - Class: nav2_rviz_plugins/GoalTool
+      Topic:
+        Value: /goal_pose
+
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 10.0
+      Focal Point:
+        X: 0.0
+        Y: 0.0
+        Z: 0.0
+      Pitch: 0.785
+      Yaw: 0.785
+      Target Frame: <Fixed Frame>

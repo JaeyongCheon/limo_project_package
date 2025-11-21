@@ -1,0 +1,78 @@
+[0.029s] Invoking command in '/home/jycheon/limo_project/build/grid_map_octomap': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/jycheon/limo_project/src/grid_map/grid_map_octomap -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/grid_map_octomap
+[0.103s] -- The C compiler identification is GNU 11.4.0
+[0.178s] -- The CXX compiler identification is GNU 11.4.0
+[0.189s] -- Detecting C compiler ABI info
+[0.284s] -- Detecting C compiler ABI info - done
+[0.293s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.294s] -- Detecting C compile features
+[0.294s] -- Detecting C compile features - done
+[0.298s] -- Detecting CXX compiler ABI info
+[0.407s] -- Detecting CXX compiler ABI info - done
+[0.417s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.417s] -- Detecting CXX compile features
+[0.418s] -- Detecting CXX compile features - done
+[0.422s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.614s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.731s] -- Found grid_map_cmake_helpers: 2.0.1 (/home/jycheon/limo_project/install/grid_map_cmake_helpers/share/grid_map_cmake_helpers/cmake)
+[0.731s] -- Found grid_map_core: 2.0.1 (/home/jycheon/limo_project/install/grid_map_core/share/grid_map_core/cmake)
+[0.754s] -- Found Octomap (version ): /usr/include
+[0.760s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.874s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.877s] -- Looking for pthread.h
+[0.984s] -- Looking for pthread.h - found
+[0.984s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.098s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.100s] -- Found Threads: TRUE  
+[1.107s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.107s] -- Configured cppcheck include dirs: /home/jycheon/limo_project/src/grid_map/grid_map_octomap/include
+[1.107s] -- Configured cppcheck exclude dirs and/or files: 
+[1.109s] -- Added test 'lint_cmake' to check CMake code style
+[1.110s] -- Added test 'uncrustify' to check C / C++ code style
+[1.111s] -- Configured uncrustify additional arguments: 
+[1.111s] -- Added test 'xmllint' to check XML markup files
+[1.115s] -- Configuring done
+[1.126s] -- Generating done
+[1.131s] -- Build files have been written to: /home/jycheon/limo_project/build/grid_map_octomap
+[1.138s] Invoked command in '/home/jycheon/limo_project/build/grid_map_octomap' returned '0': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} /usr/bin/cmake /home/jycheon/limo_project/src/grid_map/grid_map_octomap -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/grid_map_octomap
+[1.141s] Invoking command in '/home/jycheon/limo_project/build/grid_map_octomap': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/jycheon/limo_project/build/grid_map_octomap -- -j22 -l22
+[1.213s] [ 11%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[1.214s] [ 22%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[1.215s] [ 33%] [32mBuilding CXX object CMakeFiles/grid_map_octomap.dir/src/GridMapOctomapConverter.cpp.o[0m
+[2.420s] [ 44%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[2.496s] [ 44%] Built target gtest_main
+[5.155s] [ 55%] [32m[1mLinking CXX static library libgrid_map_octomap.a[0m
+[5.226s] [ 66%] [32m[1mLinking CXX static library libgtest.a[0m
+[5.231s] [ 66%] Built target grid_map_octomap
+[5.323s] [ 66%] Built target gtest
+[5.360s] [ 77%] [32mBuilding CXX object CMakeFiles/grid_map_octomap-test.dir/test/test_grid_map_octomap.cpp.o[0m
+[5.361s] [ 88%] [32mBuilding CXX object CMakeFiles/grid_map_octomap-test.dir/test/OctomapConverterTest.cpp.o[0m
+[8.026s] [100%] [32m[1mLinking CXX executable grid_map_octomap-test[0m
+[8.222s] [100%] Built target grid_map_octomap-test
+[8.240s] Invoked command in '/home/jycheon/limo_project/build/grid_map_octomap' returned '0': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --build /home/jycheon/limo_project/build/grid_map_octomap -- -j22 -l22
+[8.243s] Invoking command in '/home/jycheon/limo_project/build/grid_map_octomap': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/jycheon/limo_project/build/grid_map_octomap
+[8.255s] -- Install configuration: ""
+[8.255s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/lib/libgrid_map_octomap.a
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/include/grid_map_octomap
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/include/grid_map_octomap/grid_map_octomap.hpp
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/include/grid_map_octomap/GridMapOctomapConverter.hpp
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/environment/library_path.sh
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/environment/library_path.dsv
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/ament_index/resource_index/package_run_dependencies/grid_map_octomap
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/ament_index/resource_index/parent_prefix_path/grid_map_octomap
+[8.256s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/environment/ament_prefix_path.sh
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/environment/ament_prefix_path.dsv
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/environment/path.sh
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/environment/path.dsv
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/local_setup.bash
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/local_setup.sh
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/local_setup.zsh
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/local_setup.dsv
+[8.257s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/package.dsv
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/ament_index/resource_index/packages/grid_map_octomap
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/cmake/ament_cmake_export_dependencies-extras.cmake
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/cmake/ament_cmake_export_include_directories-extras.cmake
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/cmake/ament_cmake_export_libraries-extras.cmake
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/cmake/grid_map_octomapConfig.cmake
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/cmake/grid_map_octomapConfig-version.cmake
+[8.258s] -- Installing: /home/jycheon/limo_project/install/grid_map_octomap/share/grid_map_octomap/package.xml
+[8.261s] Invoked command in '/home/jycheon/limo_project/build/grid_map_octomap' returned '0': AMENT_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jycheon/limo_project/install/grid_map_core:/home/jycheon/limo_project/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/z_surface_rviz_plugin:/home/jycheon/limo_ws/install/limo_rough_terrain_launch:/home/jycheon/limo_ws/install/quad_surface_msg:/home/jycheon/limo_ws/install/nav2_traversability_plugin:/home/jycheon/limo_ws/install/limo_base:/home/jycheon/limo_ws/install/limo_msgs:/home/jycheon/limo_ws/install/limo_description:/home/jycheon/limo_ws/install/limo_car:/home/jycheon/limo_ws/install/heightmap_msg:/home/jycheon/limo_ws/install/grid_map_ros:/home/jycheon/limo_ws/install/grid_map_msgs:/home/jycheon/limo_ws/install/grid_map_cv:/home/jycheon/limo_ws/install/grid_map_core:/home/jycheon/limo_ws/install/grid_map_cmake_helpers:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble LD_LIBRARY_PATH=/home/jycheon/limo_project/install/grid_map_core/lib:${LD_LIBRARY_PATH} /usr/bin/cmake --install /home/jycheon/limo_project/build/grid_map_octomap

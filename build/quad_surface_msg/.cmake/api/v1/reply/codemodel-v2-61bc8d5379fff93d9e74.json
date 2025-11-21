@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-399193fd5025cfa2cfdd.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "quad_surface_msg__py",
+					"jsonFile" : "directory-quad_surface_msg__py-3d3b8c15eb703a512209.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/jycheon/limo_project/build/quad_surface_msg/quad_surface_msg__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "quad_surface_msg",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_quad_surface_msg_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_quad_surface_msg_egg-1780842e47e5a24aed1e.json",
+					"name" : "ament_cmake_python_build_quad_surface_msg_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_quad_surface_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_quad_surface_msg-73013a952562d2163e5a.json",
+					"name" : "ament_cmake_python_copy_quad_surface_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg-2b32e5897ca6943ec21d.json",
+					"name" : "quad_surface_msg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__cpp-c7b8c78133b4a8538446.json",
+					"name" : "quad_surface_msg__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "quad_surface_msg__py::@5114fa47331eb0123766",
+					"jsonFile" : "target-quad_surface_msg__py-0b4573742ce3cc893c0f.json",
+					"name" : "quad_surface_msg__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_generator_c-8098354b9e2e2f516cc0.json",
+					"name" : "quad_surface_msg__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_generator_py-d44081e8ce5b5c19a71c.json",
+					"name" : "quad_surface_msg__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_c-5a185927afefcf9e1387.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_c__pyext-a38616a74cb9a7d35130.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_cpp-7ccf084b7ba251574812.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_fastrtps_c-6afa6eac3309a733b58e.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_fastrtps_c__pyext-8b3d56052e7d77c9e79b.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_fastrtps_cpp-c042f0ad2ce3d82e5321.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_introspection_c-1ed16310831f9d496ea6.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_introspection_c__pyext-faef4be279e100f5272f.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg__rosidl_typesupport_introspection_cpp-27efe7a42ac203c34385.json",
+					"name" : "quad_surface_msg__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "quad_surface_msg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-quad_surface_msg_uninstall-620a881c50a11cbd6601.json",
+					"name" : "quad_surface_msg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c4f90d033d70eb38b5ee.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/jycheon/limo_project/build/quad_surface_msg",
+		"source" : "/home/jycheon/limo_project/src/traversability-nav2/quad_surface_msg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

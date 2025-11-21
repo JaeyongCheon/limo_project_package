@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>generic_rough_terrain_nav</name>
+  <version>0.1.0</version>
+  <description>Generic rough terrain navigation for multiple robot platforms</description>
+  <maintainer email="jjae058159@kau.kr">jycheon</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>rtabmap_launch</exec_depend>
+  <exec_depend>traversability</exec_depend>
+  <exec_depend>grid_map_ros</exec_depend>
+  <exec_depend>nav2_traversability_plugin</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>launch</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

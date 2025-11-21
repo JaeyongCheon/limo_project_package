@@ -1,0 +1,118 @@
+[0.022s] Invoking command in '/home/jycheon/limo_project/build/z_surface_rviz_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake /home/jycheon/limo_project/src/traversability-nav2/z_surface_rviz_plugin -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/z_surface_rviz_plugin
+[0.093s] -- The C compiler identification is GNU 11.4.0
+[0.163s] -- The CXX compiler identification is GNU 11.4.0
+[0.172s] -- Detecting C compiler ABI info
+[0.256s] -- Detecting C compiler ABI info - done
+[0.266s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.266s] -- Detecting C compile features
+[0.267s] -- Detecting C compile features - done
+[0.271s] -- Detecting CXX compiler ABI info
+[0.361s] -- Detecting CXX compiler ABI info - done
+[0.372s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.372s] -- Detecting CXX compile features
+[0.373s] -- Detecting CXX compile features - done
+[0.376s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.577s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.712s] -- Found rviz_common: 11.2.22 (/opt/ros/humble/share/rviz_common/cmake)
+[0.758s] -- Setting assimp_DIR to: '/opt/ros/humble/share/rviz_assimp_vendor/cmake/../../../opt/rviz_assimp_vendor/lib/cmake/assimp-4.1'
+[0.771s] -- Setting OGRE_DIR to: '/opt/ros/humble/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[0.773s] -- Found OGRE
+[0.774s] --   static     : OFF
+[0.774s] --   components : HLMS;MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[0.774s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.774s] --   media      : /opt/ros/humble/opt/rviz_ogre_vendor/share/OGRE/Media
+[0.774s] -- OGRE_LIBRARIES: OgreHLMS;OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[0.774s] -- OGRE_LIBRARY_DIRS: /opt/ros/humble/opt/rviz_ogre_vendor/lib
+[0.775s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.775s] -- OGRE_PLUGIN_DIR: /opt/ros/humble/opt/rviz_ogre_vendor/lib/OGRE
+[0.775s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.775s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.775s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.775s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/humble/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.816s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[0.826s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[0.949s] -- Found X11: /usr/include   
+[0.950s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.051s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.051s] -- Looking for gethostbyname
+[1.147s] -- Looking for gethostbyname - found
+[1.147s] -- Looking for connect
+[1.239s] -- Looking for connect - found
+[1.239s] -- Looking for remove
+[1.338s] -- Looking for remove - found
+[1.338s] -- Looking for shmat
+[1.426s] -- Looking for shmat - found
+[1.426s] -- Looking for IceConnectionNumber in ICE
+[1.507s] -- Looking for IceConnectionNumber in ICE - found
+[1.639s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.776s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.797s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.825s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.866s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.921s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.276s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.289s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.378s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[2.485s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.488s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[2.525s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.525s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[2.539s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[2.561s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.582s] -- Looking for pthread.h
+[2.929s] -- Looking for pthread.h - found
+[2.933s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.304s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.316s] -- Found Threads: TRUE  
+[3.643s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.643s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[4.036s] -- Found rviz_default_plugins: 11.2.22 (/opt/ros/humble/share/rviz_default_plugins/cmake)
+[4.277s] -- Found quad_surface_msg: 0.0.0 (/home/jycheon/limo_ws/install/quad_surface_msg/share/quad_surface_msg/cmake)
+[4.592s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.772s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.776s] -- Configured cppcheck include dirs: /home/jycheon/limo_project/src/traversability-nav2/z_surface_rviz_plugin/include;/home/jycheon/limo_project/src/traversability-nav2/z_surface_rviz_plugin/z_surface_rviz_plugin/include
+[4.776s] -- Configured cppcheck exclude dirs and/or files: 
+[4.783s] -- Added test 'lint_cmake' to check CMake code style
+[4.787s] -- Added test 'uncrustify' to check C / C++ code style
+[4.787s] -- Configured uncrustify additional arguments: 
+[4.792s] -- Added test 'xmllint' to check XML markup files
+[4.798s] -- Configuring done
+[5.122s] -- Generating done
+[5.147s] -- Build files have been written to: /home/jycheon/limo_project/build/z_surface_rviz_plugin
+[5.168s] Invoked command in '/home/jycheon/limo_project/build/z_surface_rviz_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake /home/jycheon/limo_project/src/traversability-nav2/z_surface_rviz_plugin -DCMAKE_INSTALL_PREFIX=/home/jycheon/limo_project/install/z_surface_rviz_plugin
+[5.173s] Invoking command in '/home/jycheon/limo_project/build/z_surface_rviz_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --build /home/jycheon/limo_project/build/z_surface_rviz_plugin -- -j22 -l22
+[5.241s] [ 16%] [34m[1mAutomatic MOC and UIC for target z_surface_rviz_plugin[0m
+[5.289s] [ 16%] Built target z_surface_rviz_plugin_autogen
+[5.339s] [ 33%] [34m[1mGenerating include/z_surface_rviz_plugin/moc_z_surface_rviz_plugin.cpp[0m
+[5.653s] [ 50%] [32mBuilding CXX object CMakeFiles/z_surface_rviz_plugin.dir/z_surface_rviz_plugin_autogen/mocs_compilation.cpp.o[0m
+[5.653s] [ 66%] [32mBuilding CXX object CMakeFiles/z_surface_rviz_plugin.dir/src/z_surface_rviz_plugin.cpp.o[0m
+[5.656s] [ 83%] [32mBuilding CXX object CMakeFiles/z_surface_rviz_plugin.dir/include/z_surface_rviz_plugin/moc_z_surface_rviz_plugin.cpp.o[0m
+[21.832s] [100%] [32m[1mLinking CXX shared library libz_surface_rviz_plugin.so[0m
+[77.572s] [100%] Built target z_surface_rviz_plugin
+[77.597s] Invoked command in '/home/jycheon/limo_project/build/z_surface_rviz_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --build /home/jycheon/limo_project/build/z_surface_rviz_plugin -- -j22 -l22
+[77.597s] Invoking command in '/home/jycheon/limo_project/build/z_surface_rviz_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --install /home/jycheon/limo_project/build/z_surface_rviz_plugin
+[77.606s] -- Install configuration: ""
+[77.606s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/environment/library_path.sh
+[77.607s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/environment/library_path.dsv
+[77.608s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/lib/libz_surface_rviz_plugin.so
+[77.615s] -- Set runtime path of "/home/jycheon/limo_project/install/z_surface_rviz_plugin/lib/libz_surface_rviz_plugin.so" to ""
+[77.615s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/rviz_plugin.xml
+[77.616s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/ament_index/resource_index/package_run_dependencies/z_surface_rviz_plugin
+[77.617s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/ament_index/resource_index/parent_prefix_path/z_surface_rviz_plugin
+[77.617s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/environment/ament_prefix_path.sh
+[77.617s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/environment/ament_prefix_path.dsv
+[77.618s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/environment/path.sh
+[77.618s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/environment/path.dsv
+[77.618s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/local_setup.bash
+[77.619s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/local_setup.sh
+[77.619s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/local_setup.zsh
+[77.619s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/local_setup.dsv
+[77.619s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/package.dsv
+[77.620s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/ament_index/resource_index/packages/z_surface_rviz_plugin
+[77.620s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/ament_index/resource_index/rviz_common__pluginlib__plugin/z_surface_rviz_plugin
+[77.621s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/cmake/ament_cmake_export_libraries-extras.cmake
+[77.621s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/cmake/ament_cmake_export_dependencies-extras.cmake
+[77.621s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/cmake/z_surface_rviz_pluginConfig.cmake
+[77.621s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/cmake/z_surface_rviz_pluginConfig-version.cmake
+[77.622s] -- Installing: /home/jycheon/limo_project/install/z_surface_rviz_plugin/share/z_surface_rviz_plugin/package.xml
+[77.625s] Invoked command in '/home/jycheon/limo_project/build/z_surface_rviz_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jycheon/limo_ws/install/traversability:/opt/ros/humble /usr/bin/cmake --install /home/jycheon/limo_project/build/z_surface_rviz_plugin

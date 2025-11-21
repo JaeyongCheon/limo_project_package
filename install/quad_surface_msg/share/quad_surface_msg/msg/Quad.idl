@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from quad_surface_msg/msg/Quad.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point32.idl"
+
+module quad_surface_msg {
+  module msg {
+    typedef geometry_msgs::msg::Point32 geometry_msgs__msg__Point32;
+    typedef geometry_msgs__msg__Point32 geometry_msgs__msg__Point32__4[4];
+    @verbatim (language="comment", text=
+      "Quad.msg")
+    struct Quad {
+      @verbatim (language="comment", text=
+        "List of vertices for a quad (in order: bottom-left, bottom-right, top-right, top-left)")
+      geometry_msgs__msg__Point32__4 vertices;
+    };
+  };
+};

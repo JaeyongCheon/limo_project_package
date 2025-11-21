@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from quad_surface_msg/msg/QuadSurface.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "quad_surface_msg/msg/Quad.idl"
+#include "std_msgs/msg/Header.idl"
+
+module quad_surface_msg {
+  module msg {
+    @verbatim (language="comment", text=
+      "SurfaceMap.msg")
+    struct QuadSurface {
+      std_msgs::msg::Header header;
+
+      geometry_msgs::msg::Pose origin;
+
+      @verbatim (language="comment", text=
+        "Array of quads representing the surface map")
+      sequence<quad_surface_msg::msg::Quad> quads;
+    };
+  };
+};
